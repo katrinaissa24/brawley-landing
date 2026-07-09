@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Editor / local tooling noise
+*.log
+.claude/settings.local.json
+
+# Temp reference files
+_ref-*.html

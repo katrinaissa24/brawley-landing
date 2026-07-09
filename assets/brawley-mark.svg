@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <!-- Brawley mark: geometric lowercase "b" — stem + bowl, orange dot as the counter -->
+  <g fill="#141412">
+    <rect x="56" y="32" width="38" height="168" rx="19"/>
+    <circle cx="114" cy="142" r="58"/>
+  </g>
+  <circle cx="139" cy="142" r="22" fill="#E1490F"/>
+</svg>

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brawley — Start everything. Finish something.</title>
+<meta name="description" content="Brawley pulls your half-finished projects into one focused day — so the things you start actually ship. Free during beta on macOS and Windows.">
+<link rel="icon" href="assets/brawley-icon-cream.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<div class="nav-wrap">
+  <nav class="nav">
+    <a href="#top" class="nav__brand">
+      <img class="nav__logo" src="assets/brawley-icon-cream.svg" alt="Brawley logo" width="30" height="30">
+      <span class="nav__name">Brawley</span>
+    </a>
+    <div class="nav__links">
+      <a href="#method" class="nav__link">Method</a>
+      <a href="#features" class="nav__link">Features</a>
+      <a href="#pricing" class="nav__link">Pricing</a>
+    </div>
+    <a href="#get" class="btn btn--dark nav__cta">Download</a>
+  </nav>
+</div>
+
+<!-- ============ HERO ============ -->
+<header id="top" class="hero">
+
+  <!-- floating task fragments (cursor-reactive) -->
+  <div class="chip-wrap" style="left:5%; top:20%">
+    <div class="chip" data-float data-depth="1.4" data-amp="12" data-ph="0" data-spd="1">
+      <span class="chip__dot"></span>Design landing page hero · 2h
+    </div>
+  </div>
+  <div class="chip-wrap" style="right:6%; top:17%">
+    <div class="chip" data-float data-depth="0.9" data-amp="14" data-ph="2.1" data-spd="0.8">
+      <span class="chip__dot chip__dot--accent"></span>Practice test #3 · High
+    </div>
+  </div>
+  <div class="chip-wrap" style="left:9%; bottom:24%">
+    <div class="chip" data-float data-depth="1.1" data-amp="10" data-ph="4.4" data-spd="1.2">
+      <span class="chip__dot"></span>Ship MVP to first 10 users · 33%
+    </div>
+  </div>
+  <div class="chip-wrap" style="right:8%; bottom:20%">
+    <div class="chip" data-float data-depth="1.6" data-amp="13" data-ph="1.2" data-spd="0.9">
+      <span class="chip__dot"></span>Morning run · 30m
+    </div>
+  </div>
+  <div class="chip-wrap" style="left:22%; top:9%">
+    <div class="chip chip--dark" data-float data-depth="0.7" data-amp="9" data-ph="3.3" data-spd="1.1">
+      Inbox · 3
+    </div>
+  </div>
+  <div class="chip-wrap" style="right:20%; bottom:8%">
+    <div class="chip" data-float data-depth="1.2" data-amp="11" data-ph="5.6" data-spd="0.7">
+      <span class="chip__dot"></span>Rename 400 layers · someday
+    </div>
+  </div>
+
+  <!-- hero copy -->
+  <div class="hero__inner">
+    <div class="eyebrow">For serial starters</div>
+    <div class="hero__tilt" data-tilt>
+      <h1 class="hero__title">
+        <span>Start everything.</span>
+        <span class="title-outline">Finish something.</span>
+      </h1>
+    </div>
+    <p class="hero__sub">Brawley pulls your eleven half-finished projects into one focused day — so the things you start actually ship.</p>
+
+    <!-- TODO: point href at the real installer URLs once builds are ready -->
+    <div class="hero__actions">
+      <a href="#" class="btn btn--dark" data-os="mac">
+        <svg viewBox="0 0 384 512" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM262.1 104.5c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+        Download on Mac
+      </a>
+      <a href="#" class="btn btn--ghost" data-os="windows">
+        <svg viewBox="0 0 448 512" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M0 93.7l183.6-25.3v177.4H0V93.7zm0 324.6l183.6 25.3V268.4H0v149.9zm203.8 28L448 480V268.4H203.8v177.9zm0-380.6v180.1H448V32L203.8 65.7z"/></svg>
+        Download on Windows
+      </a>
+    </div>
+    <div class="hero__note">macOS 14+ &amp; Windows 10+ · Free during beta</div>
+  </div>
+</header>
+
+<!-- ============ STORY: chaos -> order ============ -->
+<section id="method" class="story" data-story>
+  <div class="story__sticky">
+
+    <!-- crossfading headline behind the cards -->
+    <div class="story__words">
+      <div class="story__words-inner">
+        <div class="word" data-word-a>All at once</div>
+        <div class="word word--b" data-word-b>One at a time</div>
+      </div>
+    </div>
+
+    <!-- the tasks that converge -->
+    <div class="story__cards">
+      <div class="task" data-scatter="-420,-240,-16" style="--sx:-420px;--sy:-240px;--sr:-16deg">
+        <span class="task__radio"><span class="task__check" data-check>✓</span></span>
+        <span class="task__label">Write launch email</span>
+        <span class="task__tag">Startup</span>
+      </div>
+      <div class="task" data-scatter="360,-170,13" style="--sx:360px;--sy:-170px;--sr:13deg">
+        <span class="task__radio"><span class="task__check" data-check>✓</span></span>
+        <span class="task__label">Practice test #4</span>
+        <span class="task__tag">Learning</span>
+      </div>
+      <div class="task" data-scatter="-300,120,-9" style="--sx:-300px;--sy:120px;--sr:-9deg">
+        <span class="task__radio"><span class="task__check" data-check>✓</span></span>
+        <span class="task__label">Edit portfolio shots</span>
+        <span class="task__tag">Photo</span>
+      </div>
+      <div class="task" data-scatter="410,210,15" style="--sx:410px;--sy:210px;--sr:15deg">
+        <span class="task__radio"><span class="task__check" data-check>✓</span></span>
+        <span class="task__label">Call clinic vendor</span>
+        <span class="task__tag">Clinic</span>
+      </div>
+      <div class="task" data-scatter="-160,-60,6" style="--sx:-160px;--sy:-60px;--sr:6deg">
+        <span class="task__radio"><span class="task__check task__check--accent" data-check>✓</span></span>
+        <span class="task__label">Morning run</span>
+        <span class="task__tag">Personal</span>
+      </div>
+    </div>
+
+    <div class="story__hint">Keep scrolling — watch the pile become a plan</div>
+  </div>
+</section>
+
+<!-- ============ SCROLL MARQUEE (dark) ============ -->
+<section class="marquee">
+  <div class="marquee__label">The multitasker's loop</div>
+
+  <div class="marquee__row">
+    <div class="marquee__track" data-mline="-1" style="margin-left:-28%">
+      <span>Started</span><span class="is-outline">Started</span><span>Started</span><span class="is-outline">Started</span><span>Started</span><span class="is-outline">Started</span><span>Started</span>
+    </div>
+  </div>
+  <div class="marquee__row">
+    <div class="marquee__track" data-mline="1" style="margin-left:-38%">
+      <span class="is-outline">Half-done</span><span>Half-done</span><span class="is-outline">Half-done</span><span>Half-done</span><span class="is-outline">Half-done</span><span>Half-done</span>
+    </div>
+  </div>
+  <div class="marquee__row">
+    <div class="marquee__track" data-mline="-1" style="margin-left:-30%">
+      <span>Scattered</span><span class="is-outline">Scattered</span><span>Scattered</span><span class="is-outline">Scattered</span><span>Scattered</span><span class="is-outline">Scattered</span>
+    </div>
+  </div>
+  <div class="marquee__row">
+    <div class="marquee__track" data-mline="1" style="margin-left:-36%">
+      <span class="is-outline">Finished.</span><span class="is-accent">Finished.</span><span class="is-outline">Finished.</span><span class="is-accent">Finished.</span><span class="is-outline">Finished.</span><span class="is-accent">Finished.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES (pinned stacking scroll) ============ -->
+<section id="features" class="method">
+  <div class="method__intro">
+    <div class="method__eyebrow">The method</div>
+    <h2 class="method__title">Built to end the open-loop life.</h2>
+    <div class="method__hint">Scroll — the method stacks up, one piece at a time</div>
+  </div>
+
+  <div class="stack">
+
+    <!-- 01 -->
+    <article class="panel panel--light" data-panel="1">
+      <div class="panel__inner">
+        <div class="panel__text">
+          <div class="panel__num">01</div>
+          <h3 class="panel__heading">One honest<br>day</h3>
+          <p class="panel__desc">Today shows only what fits — three tasks and four hours, not forty. If it doesn't fit, it doesn't pretend to. You end the day actually done.</p>
+        </div>
+        <div class="panel__visual">
+          <div class="mock">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px">
+              <span style="font-family:Anton,sans-serif; text-transform:uppercase; font-size:22px">Today</span>
+              <span style="font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:#B9B6AD">Tue · Jul 9</span>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:12px">
+              <div style="display:flex; align-items:center; gap:12px; font-size:15px; color:#55534D; padding:14px 16px; background:#F7F5F0; border-radius:12px"><span style="width:16px; height:16px; border-radius:50%; border:2px solid #C9C6BE; flex:none"></span>Write launch email</div>
+              <div style="display:flex; align-items:center; gap:12px; font-size:15px; color:#55534D; padding:14px 16px; background:#F7F5F0; border-radius:12px"><span style="width:16px; height:16px; border-radius:50%; border:2px solid #C9C6BE; flex:none"></span>Practice test #4</div>
+              <div style="display:flex; align-items:center; gap:12px; font-size:15px; color:#55534D; padding:14px 16px; background:#F7F5F0; border-radius:12px"><span style="width:16px; height:16px; border-radius:50%; border:2px solid #E1490F; flex:none"></span>Morning run</div>
+            </div>
+            <div style="margin-top:20px; height:8px; border-radius:5px; background:#E4E1D8; overflow:hidden"><div style="width:100%; height:100%; background:#141412"></div></div>
+            <div style="margin-top:10px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:#8A877F">3 tasks · 4h — full</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 02 -->
+    <article class="panel panel--light panel--reverse" data-panel="2">
+      <div class="panel__inner">
+        <div class="panel__text">
+          <div class="panel__num">02</div>
+          <h3 class="panel__heading">Sprints, not<br>someday</h3>
+          <p class="panel__desc">Week-long cycles with a visible finish line. Anything that keeps carrying over gets called out — kill it or commit. No more infinite backlog.</p>
+        </div>
+        <div class="panel__visual">
+          <div class="mock">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:22px">
+              <span style="font-family:Anton,sans-serif; text-transform:uppercase; font-size:22px">Sprint · wk 12</span>
+              <span style="font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:#E1490F; font-weight:600">2 days left</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#8A877F; margin-bottom:10px"><span>Mon</span><span>Wed</span><span>Fri</span></div>
+            <div style="height:14px; border-radius:8px; background:#E4E1D8; overflow:hidden; margin-bottom:22px"><div style="width:70%; height:100%; background:#E1490F"></div></div>
+            <div style="display:flex; flex-direction:column; gap:11px">
+              <div style="display:flex; align-items:center; gap:12px; font-size:14px; color:#141412"><span style="width:16px; height:16px; border-radius:5px; background:#141412; display:flex; align-items:center; justify-content:center; color:#fff; font-size:11px; flex:none">✓</span>Ship onboarding flow</div>
+              <div style="display:flex; align-items:center; gap:12px; font-size:14px; color:#141412"><span style="width:16px; height:16px; border-radius:5px; background:#141412; display:flex; align-items:center; justify-content:center; color:#fff; font-size:11px; flex:none">✓</span>Fix billing bug</div>
+              <div style="display:flex; align-items:center; gap:12px; font-size:14px; color:#8A877F"><span style="width:16px; height:16px; border-radius:5px; border:2px solid #C9C6BE; flex:none"></span>Write release notes</div>
+            </div>
+            <div style="margin-top:20px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:#8A877F">7 of 10 shipped</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 03 (dark) -->
+    <article class="panel panel--dark" data-panel="3">
+      <div class="panel__inner">
+        <div class="panel__text">
+          <div class="panel__num">03</div>
+          <h3 class="panel__heading">Insights<br>that sting</h3>
+          <p class="panel__desc">See where the week actually went — which projects ate your hours, and which ones quietly moved forward while you weren't looking.</p>
+        </div>
+        <div class="panel__visual">
+          <div class="mock">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px">
+              <span style="font-family:Anton,sans-serif; text-transform:uppercase; font-size:22px">Hours / project</span>
+              <span style="font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:rgba(245,243,238,.4)">This week</span>
+            </div>
+            <div style="display:flex; align-items:flex-end; gap:14px; height:150px; margin-bottom:16px">
+              <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-end; height:100%"><div style="height:60%; background:rgba(245,243,238,.85); border-radius:5px 5px 0 0"></div></div>
+              <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-end; height:100%"><div style="height:100%; background:#E1490F; border-radius:5px 5px 0 0"></div></div>
+              <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-end; height:100%"><div style="height:35%; background:rgba(245,243,238,.35); border-radius:5px 5px 0 0"></div></div>
+              <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-end; height:100%"><div style="height:52%; background:rgba(245,243,238,.85); border-radius:5px 5px 0 0"></div></div>
+              <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-end; height:100%"><div style="height:22%; background:rgba(245,243,238,.35); border-radius:5px 5px 0 0"></div></div>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:11px; letter-spacing:.06em; color:rgba(245,243,238,.5)"><span>App</span><span style="color:#E1490F; font-weight:600">Launch</span><span>Study</span><span>Health</span><span>Misc</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 04 -->
+    <article class="panel panel--light panel--reverse" data-panel="4">
+      <div class="panel__inner">
+        <div class="panel__text">
+          <div class="panel__num">04</div>
+          <h3 class="panel__heading">Plan my<br>day</h3>
+          <p class="panel__desc">One click sorts the pile: what to do now, what to defer, and what to finally admit you'll never do. The honesty is the feature.</p>
+        </div>
+        <div class="panel__visual">
+          <div class="mock">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:22px">
+              <span style="font-family:Anton,sans-serif; text-transform:uppercase; font-size:22px">Plan my day</span>
+              <span style="font-size:11px; font-weight:600; color:#F5F3EE; background:#E1490F; padding:5px 11px; border-radius:999px">Auto-sorted</span>
+            </div>
+            <div style="display:flex; gap:10px">
+              <div style="flex:1; display:flex; flex-direction:column; gap:8px">
+                <div style="font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#8A877F; margin-bottom:2px">Now · 3</div>
+                <div style="height:34px; border-radius:8px; background:#141412"></div>
+                <div style="height:34px; border-radius:8px; background:#141412"></div>
+                <div style="height:34px; border-radius:8px; background:#141412"></div>
+              </div>
+              <div style="flex:1; display:flex; flex-direction:column; gap:8px">
+                <div style="font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#8A877F; margin-bottom:2px">Later · 6</div>
+                <div style="height:34px; border-radius:8px; background:#DEDBD2"></div>
+                <div style="height:34px; border-radius:8px; background:#DEDBD2"></div>
+              </div>
+              <div style="flex:1; display:flex; flex-direction:column; gap:8px">
+                <div style="font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#8A877F; margin-bottom:2px">Never · 2</div>
+                <div style="height:34px; border-radius:8px; border:1px dashed #C4C1B8"></div>
+                <div style="height:34px; border-radius:8px; border:1px dashed #C4C1B8"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ PRODUCT SHOT ============ -->
+<section class="product">
+  <h2 class="product__title">Your day, on one screen.</h2>
+  <!-- TODO: replace the placeholder below with your demo <img> or <video> -->
+  <div class="product__frame" id="demo-media">
+    <div class="demo-placeholder">
+      <div class="demo-placeholder__box">
+        <svg class="demo-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2.5" y="4" width="19" height="14" rx="2.5"></rect>
+          <path d="M10 9.2v5.6l4.8-2.8z"></path>
+          <path d="M8 21h8"></path>
+        </svg>
+        <div class="demo-placeholder__title">Demo coming soon</div>
+        <div class="demo-placeholder__sub">Screenshot or video of the app goes here.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOCIAL PROOF ============ -->
+<section class="quotes">
+  <div class="quotes__grid">
+    <figure class="quote">
+      <blockquote>"I had fourteen projects 'in progress'. Brawley made me pick three. I shipped two."</blockquote>
+      <figcaption>Maya R. — indie developer</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>"The insights page is rude. In a good way."</blockquote>
+      <figcaption>Dan K. — designer &amp; photographer</figcaption>
+    </figure>
+    <figure class="quote">
+      <blockquote>"The first tool that treats multitasking as the problem, not the feature."</blockquote>
+      <figcaption>Priya S. — founder, three times over</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section id="pricing" class="pricing">
+  <h2 class="pricing__title">Pay nothing.<br>Finish everything.</h2>
+  <div class="plans">
+    <div class="plan">
+      <div class="plan__head">
+        <div class="plan__kicker">Personal</div>
+        <div class="plan__badge">Beta · open now</div>
+      </div>
+      <div class="plan__price"><b>$0</b><span>free while in beta</span></div>
+      <p class="plan__desc">Unlimited projects and tasks, sprints, review and insights. The whole app, on your Mac or PC.</p>
+      <a href="#get" class="plan__cta">Download the beta →</a>
+    </div>
+    <div class="plan">
+      <div class="plan__head">
+        <div class="plan__kicker">Teams</div>
+        <div class="plan__badge plan__badge--muted">At launch</div>
+      </div>
+      <div class="plan__price"><b>$8</b><span>per person / month</span></div>
+      <p class="plan__desc">Everything in Personal, plus shared projects, team sprints and insights across the whole team.</p>
+      <a href="#get" class="plan__cta plan__cta--muted">Join the waitlist →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section id="get" class="cta">
+  <div class="cta__word">Finish.</div>
+  <p class="cta__sub">The beta is free while we build. Bring your pile of projects — leave with a plan.</p>
+  <!-- TODO: point href at the real installer URLs once builds are ready -->
+  <div class="cta__actions">
+    <a href="#" class="btn btn--light" data-os="mac">
+      <svg viewBox="0 0 384 512" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM262.1 104.5c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+      Download on Mac
+    </a>
+    <a href="#" class="btn btn--outline-light" data-os="windows">
+      <svg viewBox="0 0 448 512" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M0 93.7l183.6-25.3v177.4H0V93.7zm0 324.6l183.6 25.3V268.4H0v149.9zm203.8 28L448 480V268.4H203.8v177.9zm0-380.6v180.1H448V32L203.8 65.7z"/></svg>
+      Download on Windows
+    </a>
+  </div>
+  <div class="cta__note">macOS 14+ &amp; Windows 10+ · Free during beta</div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <!-- Brawley mark, cropped tight + recolored for the dark footer -->
+  <svg class="footer__mark" viewBox="52 28 124 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brawley" style="color:rgba(245,243,238,.72)">
+    <g fill="currentColor">
+      <rect x="56" y="32" width="38" height="168" rx="19"/>
+      <circle cx="114" cy="142" r="58"/>
+    </g>
+    <circle cx="139" cy="142" r="22" fill="#E1490F"/>
+  </svg>
+  <span class="footer__name">Brawley</span>
+  <span>© 2026</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
