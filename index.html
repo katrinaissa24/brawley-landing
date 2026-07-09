@@ -17,13 +17,12 @@
 <div class="nav-wrap">
   <nav class="nav">
     <a href="#top" class="nav__brand">
-      <img class="nav__logo" src="assets/brawley-icon-cream.svg" alt="Brawley logo" width="30" height="30">
+      <img class="nav__logo" src="assets/brawley-icon-ink.svg" alt="Brawley logo" width="30" height="30">
       <span class="nav__name">Brawley</span>
     </a>
     <div class="nav__links">
       <a href="#method" class="nav__link">Method</a>
       <a href="#features" class="nav__link">Features</a>
-      <a href="#pricing" class="nav__link">Pricing</a>
     </div>
     <a href="#get" class="btn btn--dark nav__cta">Download</a>
   </nav>
@@ -163,16 +162,16 @@
 
 <!-- ============ FEATURES (pinned stacking scroll) ============ -->
 <section id="features" class="method">
-  <div class="method__intro">
+  <div class="method__intro" data-reveal>
     <div class="method__eyebrow">The method</div>
     <h2 class="method__title">Built to end the open-loop life.</h2>
-    <div class="method__hint">Scroll — the method stacks up, one piece at a time</div>
+    <div class="method__hint">Scroll — the method reveals itself, one piece at a time</div>
   </div>
 
   <div class="stack">
 
     <!-- 01 -->
-    <article class="panel panel--light" data-panel="1">
+    <article class="panel panel--light" data-panel="1" data-reveal>
       <div class="panel__inner">
         <div class="panel__text">
           <div class="panel__num">01</div>
@@ -198,7 +197,7 @@
     </article>
 
     <!-- 02 -->
-    <article class="panel panel--light panel--reverse" data-panel="2">
+    <article class="panel panel--light panel--reverse" data-panel="2" data-reveal>
       <div class="panel__inner">
         <div class="panel__text">
           <div class="panel__num">02</div>
@@ -225,7 +224,7 @@
     </article>
 
     <!-- 03 (dark) -->
-    <article class="panel panel--dark" data-panel="3">
+    <article class="panel panel--dark" data-panel="3" data-reveal>
       <div class="panel__inner">
         <div class="panel__text">
           <div class="panel__num">03</div>
@@ -252,7 +251,7 @@
     </article>
 
     <!-- 04 -->
-    <article class="panel panel--light panel--reverse" data-panel="4">
+    <article class="panel panel--light panel--reverse" data-panel="4" data-reveal>
       <div class="panel__inner">
         <div class="panel__text">
           <div class="panel__num">04</div>
@@ -294,17 +293,251 @@
 <!-- ============ PRODUCT SHOT ============ -->
 <section class="product">
   <h2 class="product__title">Your day, on one screen.</h2>
-  <!-- TODO: replace the placeholder below with your demo <img> or <video> -->
+  <!-- Self-playing recreation of the Brawley macOS app: cycles Today → Insights → Inbox on its own -->
   <div class="product__frame" id="demo-media">
-    <div class="demo-placeholder">
-      <div class="demo-placeholder__box">
-        <svg class="demo-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2.5" y="4" width="19" height="14" rx="2.5"></rect>
-          <path d="M10 9.2v5.6l4.8-2.8z"></path>
-          <path d="M8 21h8"></path>
-        </svg>
-        <div class="demo-placeholder__title">Demo coming soon</div>
-        <div class="demo-placeholder__sub">Screenshot or video of the app goes here.</div>
+    <div class="appdemo" data-appdemo aria-label="Brawley app demo" role="img">
+      <div class="appdemo__canvas" data-canvas>
+
+        <!-- macOS menu bar -->
+        <div class="mbar">
+          <div class="mbar__l">
+            <svg class="mbar__apple" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.72c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.1-2.02-3.77-2.05-1.6-.16-3.13.94-3.94.94-.82 0-2.06-.92-3.4-.9-1.74.03-3.36 1.02-4.26 2.58-1.82 3.16-.46 7.83 1.3 10.4.86 1.25 1.88 2.66 3.22 2.61 1.3-.05 1.79-.84 3.35-.84 1.56 0 2 .84 3.37.81 1.39-.02 2.27-1.28 3.12-2.54.98-1.46 1.39-2.87 1.41-2.95-.03-.01-2.7-1.04-2.73-4.1zM14.6 5.02c.71-.87 1.19-2.07 1.06-3.27-1.02.04-2.27.68-3.01 1.54-.66.76-1.24 1.98-1.08 3.15 1.14.09 2.31-.58 3.03-1.42z"/></svg>
+            <span class="mbar__app">Brawley</span>
+            <span class="mbar__mi">File</span>
+            <span class="mbar__mi">Edit</span>
+            <span class="mbar__mi">View</span>
+            <span class="mbar__mi">Window</span>
+            <span class="mbar__mi">Help</span>
+          </div>
+          <div class="mbar__r">
+            <svg class="mbar__ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 18.5a1.6 1.6 0 100 3.2 1.6 1.6 0 000-3.2zM4.6 11.2a10.5 10.5 0 0114.8 0l-1.7 1.8a8 8 0 00-11.4 0zm3.3 3.4a5.8 5.8 0 018.2 0l-1.8 1.8a3.2 3.2 0 00-4.6 0z"/></svg>
+            <span class="mbar__ava">A</span>
+            <span class="mbar__batt">47%<svg viewBox="0 0 30 14" aria-hidden="true"><rect x="1" y="2.5" width="24" height="9" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/><rect x="26" y="5" width="2" height="4" rx="1" fill="currentColor" opacity=".55"/><rect x="2.6" y="4.1" width="11" height="5.8" rx="1.2" fill="currentColor"/></svg></span>
+            <svg class="mbar__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="8.5" height="16" rx="4.2"/><rect x="12.5" y="4" width="8.5" height="16" rx="4.2"/><circle cx="7.25" cy="8" r="1.7" fill="currentColor" stroke="none"/><circle cx="16.75" cy="16" r="1.7" fill="currentColor" stroke="none"/></svg>
+            <span class="mbar__clock">Thu 9 Jul&nbsp;&nbsp;4:55 PM</span>
+          </div>
+        </div>
+
+        <!-- app window -->
+        <div class="win">
+          <aside class="win__side">
+            <div class="tl"><i class="tl__d tl__d--r"></i><i class="tl__d tl__d--y"></i><i class="tl__d tl__d--g"></i></div>
+
+            <div class="srch">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2" stroke-linecap="round"/></svg>
+              <span class="srch__ph">Search</span>
+              <span class="kbd"><kbd>⌘</kbd><kbd>K</kbd></span>
+            </div>
+
+            <nav class="nv">
+              <div class="nv__row" data-nav="inbox">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 13h4l1.6 2.4h4.8L20 13"/><path d="M4.5 13l2.2-7h10.6l2.2 7v5a1 1 0 01-1 1H5.5a1 1 0 01-1-1z"/></svg>
+                <span class="nv__lbl">Inbox</span><span class="nv__ct">2</span>
+              </div>
+              <div class="nv__row" data-nav="today">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6" stroke-linecap="round"/></svg>
+                <span class="nv__lbl">Today</span><span class="nv__ct">3</span>
+              </div>
+              <div class="nv__row" data-nav="sprint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13.5h5.2L11 21l8-10.5h-5.4z"/></svg>
+                <span class="nv__lbl">Sprint</span>
+              </div>
+              <div class="nv__row" data-nav="review">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M8.5 12.2l2.4 2.4 4.6-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="nv__lbl">Review</span>
+              </div>
+              <div class="nv__row" data-nav="insights">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>
+                <span class="nv__lbl">Insights</span>
+              </div>
+            </nav>
+
+            <div class="pj">
+              <div class="pj__head"><span>Projects</span><span class="pj__add">+</span></div>
+              <div class="pj__row"><i class="dot" style="background:#12B2A0"></i><span class="pj__nm">Learning</span><span class="pj__ct">15</span></div>
+              <div class="pj__row"><i class="dot" style="background:#8B5CF6"></i><span class="pj__nm">AI Pathfinding</span><span class="pj__ct">3</span></div>
+              <div class="pj__row"><i class="dot" style="background:#8A7A1E"></i><span class="pj__nm">Gameplay</span><span class="pj__ct">2</span></div>
+              <div class="pj__row"><i class="dot" style="background:#2E7FF1"></i><span class="pj__nm">Audio System</span><span class="pj__ct">5</span></div>
+              <div class="pj__row"><i class="dot" style="background:#EC4899"></i><span class="pj__nm">Build/Optimization</span><span class="pj__ct">3</span></div>
+              <div class="pj__row"><i class="dot" style="background:#F4B740"></i><span class="pj__nm">Game Design</span><span class="pj__ct">2</span></div>
+              <div class="pj__row"><i class="dot" style="background:#F0483E"></i><span class="pj__nm">Narrative &amp; Dialogue</span><span class="pj__ct">2</span></div>
+              <div class="pj__row"><i class="dot" style="background:#31C36A"></i><span class="pj__nm">Art &amp; Visual</span><span class="pj__ct">3</span></div>
+            </div>
+
+            <div class="side-sp"></div>
+            <div class="sett">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>
+              <span>Settings</span>
+            </div>
+          </aside>
+
+          <main class="win__main">
+
+            <!-- TODAY -->
+            <section class="vw vw--today is-live" data-view="today">
+              <div class="vw__top">
+                <div>
+                  <h3 class="vw__title">Today</h3>
+                  <p class="vw__sub">Thursday, Jul 9 · 3 tasks</p>
+                </div>
+                <button class="planbtn" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.6 5.4L19 9l-5.4 1.6L12 16l-1.6-5.4L5 9l5.4-1.6z"/><path d="M18.5 14l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z"/></svg>Plan my day</button>
+              </div>
+
+              <div class="grp">Not started · 2</div>
+              <div class="tk">
+                <span class="tk__radio"></span>
+                <div class="tk__body">
+                  <div class="tk__ttl">Handle dynamic obstacles</div>
+                  <div class="tk__meta"><i class="dot" style="background:#8B5CF6"></i>AI Pathfinding</div>
+                </div>
+              </div>
+              <div class="tk">
+                <span class="tk__radio"></span>
+                <div class="tk__body">
+                  <div class="tk__ttl">Networking Architecture — Client-server sync, Lag compensation, Rollback/resimulation, Network protocol design, Stress test</div>
+                  <div class="tk__meta"><i class="dot" style="background:#8A7A1E"></i>Gameplay</div>
+                </div>
+              </div>
+
+              <div class="grp">In progress · 1</div>
+              <div class="tk">
+                <span class="tk__radio"></span>
+                <div class="tk__body">
+                  <div class="tk__ttl">Performance Profiling — Profile CPU/GPU, Identify bottlenecks, Optimize hot paths, Frame rate stability, Target platform targets</div>
+                  <div class="tk__meta"><i class="dot" style="background:#EC4899"></i>Build/Optimization</div>
+                </div>
+              </div>
+
+              <div class="grp grp--tog">
+                <svg class="grp__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10l4 4 4-4"/></svg>
+                Done · 2
+              </div>
+              <div class="tk tk--done">
+                <span class="tk__radio tk__radio--on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l3.6 3.6L18 7.5"/></svg></span>
+                <div class="tk__body">
+                  <div class="tk__ttl">Combat System Design — Design attack/defense mechanics, Create damage formulas, Balance character abilities, Playtesting, Difficulty curves</div>
+                  <div class="tk__meta"><i class="dot" style="background:#F4B740"></i>Game Design</div>
+                </div>
+              </div>
+              <div class="tk tk--done">
+                <span class="tk__radio tk__radio--on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l3.6 3.6L18 7.5"/></svg></span>
+                <div class="tk__body">
+                  <div class="tk__ttl">Benchmark 1000 agents, Optimize queries</div>
+                  <div class="tk__meta"><i class="dot" style="background:#8B5CF6"></i>AI Pathfinding</div>
+                </div>
+              </div>
+            </section>
+
+            <!-- INSIGHTS -->
+            <section class="vw vw--insights" data-view="insights">
+              <div class="vw__top">
+                <div>
+                  <h3 class="vw__title">Insights</h3>
+                  <p class="vw__sub">This sprint · Jul 7–13 · 6 tasks completed</p>
+                </div>
+                <div class="seg">
+                  <span class="seg__on">This sprint</span><span>Last sprint</span><span>30 days</span><span>All time</span>
+                </div>
+              </div>
+
+              <div class="ins">
+                <div class="card">
+                  <span class="card__t">Sprint progress</span>
+                  <div class="sprint">
+                    <div class="donut">
+                      <svg viewBox="0 0 200 200" aria-hidden="true">
+                        <circle class="donut__bg" cx="100" cy="100" r="80"/>
+                        <circle class="donut__arc" cx="100" cy="100" r="80"/>
+                      </svg>
+                      <span class="donut__val">30%</span>
+                    </div>
+                    <div class="sprint__meta">
+                      <div class="sprint__big">6 of 20 done</div>
+                      <div class="sprint__sm">Jul 7–13</div>
+                      <div class="sprint__sm">~0m remaining</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card">
+                  <div class="card__hd">
+                    <span class="card__t">Focus distribution</span>
+                    <div class="seg seg--sm"><span class="seg__on">Tasks</span><span>Time</span></div>
+                  </div>
+                  <div class="focus">
+                    <span class="pie"></span>
+                    <div class="focus__leg">
+                      <div class="legrow"><i class="dot" style="background:#8B5CF6"></i><span>AI Pathfinding</span><b>50%</b></div>
+                      <div class="legrow"><i class="dot" style="background:#F4B740"></i><span>Game Design</span><b>50%</b></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card card--wide">
+                  <span class="card__t">Completion trend</span>
+                  <div class="trend">
+                    <div class="trend__col"><div class="trend__bars"><div class="bar" style="--h:0"></div></div><span class="trend__x">Tue 7</span></div>
+                    <div class="trend__col"><div class="trend__bars"><div class="bar" style="--h:0"></div></div><span class="trend__x">Wed 8</span></div>
+                    <div class="trend__col"><div class="trend__bars"><div class="bar" style="--h:100"></div></div><span class="trend__x">Thu 9</span></div>
+                    <div class="trend__col"><div class="trend__bars"><div class="bar" style="--h:0"></div></div><span class="trend__x">Fri 10</span></div>
+                    <div class="trend__col"><div class="trend__bars"><div class="bar" style="--h:0"></div></div><span class="trend__x">Sat 11</span></div>
+                    <div class="trend__col"><div class="trend__bars"><div class="bar" style="--h:0"></div></div><span class="trend__x">Sun 12</span></div>
+                    <div class="trend__col"><div class="trend__bars"><div class="bar" style="--h:0"></div></div><span class="trend__x">Mon 13</span></div>
+                  </div>
+                </div>
+
+                <div class="card">
+                  <span class="card__t">Project completion</span>
+                  <div class="pc">
+                    <div class="pc__row"><span class="ring" style="--p:0;--rc:#12B2A0"><span class="ring__t">0%</span></span><div class="pc__m"><div class="pc__nm"><i class="dot" style="background:#12B2A0"></i>Learning</div><div class="pc__sub">0/15 tasks</div></div></div>
+                    <div class="pc__row"><span class="ring" style="--p:25;--rc:#8B5CF6"><span class="ring__t">25%</span></span><div class="pc__m"><div class="pc__nm"><i class="dot" style="background:#8B5CF6"></i>AI Pathfinding</div><div class="pc__sub">1/4 tasks</div></div></div>
+                    <div class="pc__row"><span class="ring" style="--p:0;--rc:#8A7A1E"><span class="ring__t">0%</span></span><div class="pc__m"><div class="pc__nm"><i class="dot" style="background:#8A7A1E"></i>Gameplay</div><div class="pc__sub">0/2 tasks</div></div></div>
+                    <div class="pc__row"><span class="ring" style="--p:0;--rc:#2E7FF1"><span class="ring__t">0%</span></span><div class="pc__m"><div class="pc__nm"><i class="dot" style="background:#2E7FF1"></i>Audio System</div><div class="pc__sub">0/5 tasks</div></div></div>
+                    <div class="pc__row"><span class="ring" style="--p:0;--rc:#EC4899"><span class="ring__t">0%</span></span><div class="pc__m"><div class="pc__nm"><i class="dot" style="background:#EC4899"></i>Build/Optimization</div><div class="pc__sub">0/3 tasks</div></div></div>
+                    <div class="pc__row"><span class="ring" style="--p:33;--rc:#F4B740"><span class="ring__t">33%</span></span><div class="pc__m"><div class="pc__nm"><i class="dot" style="background:#F4B740"></i>Game Design</div><div class="pc__sub">1/3 tasks</div></div></div>
+                  </div>
+                </div>
+
+                <div class="card">
+                  <span class="card__t">Goal progress</span>
+                  <div class="goal">
+                    <div class="goal__top"><span class="goal__nm">Launch new feature by August</span><span class="goal__meta">11d · 0%</span></div>
+                    <div class="goal__bar"><span style="width:2%"></span></div>
+                  </div>
+                  <div class="goal">
+                    <div class="goal__top"><span class="goal__nm">500 Members by December</span><span class="goal__meta">175d · 12%</span></div>
+                    <div class="goal__bar"><span style="width:12%"></span></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- INBOX -->
+            <section class="vw vw--inbox" data-view="inbox">
+              <div class="vw__top">
+                <div>
+                  <h3 class="vw__title">Inbox</h3>
+                  <p class="vw__sub">2 unsorted notes — drag onto a project to file it</p>
+                </div>
+              </div>
+              <div class="dump">
+                <span class="dump__plus">+</span>
+                <span class="dump__ph">Dump a thought — Enter saves it</span>
+                <span class="kbd"><kbd>⌘</kbd><kbd>N</kbd></span>
+              </div>
+              <div class="tk"><span class="tk__radio"></span><div class="tk__body"><div class="tk__ttl">Document core loop</div></div></div>
+              <div class="tk"><span class="tk__radio"></span><div class="tk__body"><div class="tk__ttl">Revisit error in main branch</div></div></div>
+            </section>
+
+          </main>
+        </div>
+
+        <!-- self-driving cursor -->
+        <div class="curs" data-cursor>
+          <span class="curs__ring"></span>
+          <svg class="curs__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2l14 12-6.2.6 3.4 6.7-2.9 1.4-3.4-6.9L5 20z" fill="#fff" stroke="#111" stroke-width="1.2" stroke-linejoin="round"/></svg>
+        </div>
+
       </div>
     </div>
   </div>
@@ -328,31 +561,6 @@
   </div>
 </section>
 
-<!-- ============ PRICING ============ -->
-<section id="pricing" class="pricing">
-  <h2 class="pricing__title">Pay nothing.<br>Finish everything.</h2>
-  <div class="plans">
-    <div class="plan">
-      <div class="plan__head">
-        <div class="plan__kicker">Personal</div>
-        <div class="plan__badge">Beta · open now</div>
-      </div>
-      <div class="plan__price"><b>$0</b><span>free while in beta</span></div>
-      <p class="plan__desc">Unlimited projects and tasks, sprints, review and insights. The whole app, on your Mac or PC.</p>
-      <a href="#get" class="plan__cta">Download the beta →</a>
-    </div>
-    <div class="plan">
-      <div class="plan__head">
-        <div class="plan__kicker">Teams</div>
-        <div class="plan__badge plan__badge--muted">At launch</div>
-      </div>
-      <div class="plan__price"><b>$8</b><span>per person / month</span></div>
-      <p class="plan__desc">Everything in Personal, plus shared projects, team sprints and insights across the whole team.</p>
-      <a href="#get" class="plan__cta plan__cta--muted">Join the waitlist →</a>
-    </div>
-  </div>
-</section>
-
 <!-- ============ FINAL CTA ============ -->
 <section id="get" class="cta">
   <div class="cta__word">Finish.</div>
@@ -373,18 +581,12 @@
 
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
-  <!-- Brawley mark, cropped tight + recolored for the dark footer -->
-  <svg class="footer__mark" viewBox="52 28 124 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brawley" style="color:rgba(245,243,238,.72)">
-    <g fill="currentColor">
-      <rect x="56" y="32" width="38" height="168" rx="19"/>
-      <circle cx="114" cy="142" r="58"/>
-    </g>
-    <circle cx="139" cy="142" r="22" fill="#E1490F"/>
-  </svg>
+  <img class="footer__mark" src="assets/brawley-icon-cream.svg" alt="Brawley" width="22" height="22">
   <span class="footer__name">Brawley</span>
   <span>© 2026</span>
 </footer>
 
 <script src="script.js"></script>
+<script src="demo.js"></script>
 </body>
 </html>

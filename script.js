@@ -39,6 +39,19 @@
     });
   });
 
+  // Scroll-reveal: each [data-reveal] section fades + rises in as it enters view.
+  var reveals = q('[data-reveal]');
+  if (reduce || !('IntersectionObserver' in window)) {
+    reveals.forEach(function (el) { el.classList.add('is-in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -10% 0px' });
+    reveals.forEach(function (el) { io.observe(el); });
+  }
+
   if (reduce) return; // CSS already paints the resolved state
 
   var mx = 0, my = 0, tmx = 0, tmy = 0, curX = -9999, curY = -9999;
